@@ -1,0 +1,112 @@
+# ===============================
+# Python (Backend)
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+*.egg-info/
+*.egg
+dist/
+build/
+develop-eggs/
+downloads/
+eggs/
+parts/
+sdist/
+var/
+wheels/
+*.log
+*.pid
+*.seed
+*.pid.lock
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.mypy_cache/
+
+# ===============================
+# SQLite Database
+# ===============================
+*.db
+*.sqlite
+*.sqlite3
+
+# ===============================
+# Environment & Secrets
+# ===============================
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+OPENAI_API_KEY
+
+# ===============================
+# Node.js (Frontend)
+# ===============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+dist-ssr/
+*.local
+.vite/
+.cache/
+build/
+
+# ===============================
+# Editor / IDE
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-*
+
+# ===============================
+# Logs & Temporary Files
+# ===============================
+*.log
+*.tmp
+*.temp
+logs/
+*.bak
+*.cache
+
+# ===============================
+# OS generated files
+# ===============================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.dll
+
+# ===============================
+# Project specific
+# ===============================
+backend/ticketing.db
+backend/.env
+frontend/.env
+frontend/.env.local
+*.pyc
